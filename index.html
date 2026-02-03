@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Valentine 💖</title>
+
+<style>
+  body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial;
+    background: #ffe6ee;
+  }
+
+  .box {
+    text-align: center;
+    position: relative;
+  }
+
+  button {
+    padding: 12px 25px;
+    font-size: 18px;
+    margin: 10px;
+    cursor: pointer;
+  }
+
+  #non {
+    position: absolute;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Veux-tu être ma Valentine ? 💖</h2>
+  <button onclick="alert('Je savais que tu dirais oui 💘')">OUI</button>
+  <button id="non">NON</button>
+</div>
+
+<script>
+  const non = document.getElementById("non");
+
+  non.addEventListener("mouseover", () => {
+    const x = Math.random() * 300 - 150;
+    const y = Math.random() * 300 - 150;
+    non.style.transform = `translate(${x}px, ${y}px)`;
+  });
+</script>
+
+</body>
+</html>
